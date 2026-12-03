@@ -20,3 +20,7 @@
 两个 ZIP 提供模型、贴图、表情和动作。聊天时自动拥抱、歌曲结束后自动谢幕等互动由桌宠程序触发。在模型查看器里可以手动预览对应的动作。
 
 [查看本次发布及全部模型附件](https://github.com/lecsetsuna16/-l2d/releases/tag/portrait-v103-chibi-v009)
+
+## 全身立绘试作版
+
+[下载雪菜全身立绘 v104](https://github.com/lecsetsuna16/-l2d/releases/download/fullbody-v104/Setsuna-Fullbody-v104.zip)。解压后打开包内的 `setsuna_psd2live_v001.model3.json`。在 Viewer 中可试播 `motions/full_tiptoe_wave.motion3.json`（踮脚挥手）和 `motions/full_hop.motion3.json`（原地小跳）。
